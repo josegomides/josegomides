@@ -1,0 +1,192 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ps1Bg" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07070c" />
+      <stop offset="55%" stop-color="#120e21" />
+      <stop offset="100%" stop-color="#1e1535" />
+    </linearGradient>
+
+    <linearGradient id="fog" x1="0" y1="210" x2="0" y2="294" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1535" stop-opacity="0" />
+      <stop offset="100%" stop-color="#2e1f4d" stop-opacity="0.55" />
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.22" />
+    </pattern>
+
+    <clipPath id="clip">
+      <rect x="2" y="2" width="996" height="316" rx="10" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Courier New', monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="2" y="2" width="996" height="316" rx="10" fill="url(#ps1Bg)" />
+
+    <g fill="#cbd5e1" opacity="0.55">
+      <rect x="90" y="42" width="2" height="2" />
+      <rect x="175" y="75" width="2" height="2" fill="#a78bfa" />
+      <rect x="260" y="34" width="2" height="2" />
+      <rect x="380" y="52" width="2" height="2" />
+      <rect x="640" y="38" width="2" height="2" fill="#a78bfa" />
+      <rect x="735" y="64" width="2" height="2" />
+      <rect x="920" y="138" width="2" height="2" />
+      <rect x="118" y="132" width="2" height="2" />
+    </g>
+
+    <circle cx="860" cy="76" r="56" fill="url(#moonGlow)" />
+    <g>
+      <polygon points="860,42 840,52 832,76 844,100 868,108 886,98 864,96 850,82 852,60 868,48" fill="#e2e8f0" />
+      <polygon points="860,42 840,52 852,60 868,48" fill="#cbd5e1" />
+      <polygon points="832,76 844,100 850,82" fill="#94a3b8" />
+    </g>
+
+    <g opacity="0.45">
+      <polygon points="0,294 110,205 230,294" fill="#17112b" />
+      <polygon points="110,205 160,294 230,294" fill="#1f1738" />
+      <polygon points="180,294 310,225 430,294" fill="#140f26" />
+      <polygon points="600,294 740,215 860,294" fill="#17112b" />
+      <polygon points="740,215 795,294 860,294" fill="#1f1738" />
+      <polygon points="810,294 930,198 1000,260 1000,294" fill="#140f26" />
+    </g>
+
+    <g opacity="0.7">
+      <polygon points="34,294 34,218 68,218 68,294" fill="#231942" />
+      <polygon points="68,218 82,224 82,294 68,294" fill="#160f2b" />
+      <rect x="44" y="232" width="5" height="5" fill="#a78bfa" opacity="0.7" />
+      <rect x="54" y="246" width="5" height="5" fill="#f472b6" opacity="0.6" />
+
+      <polygon points="112,294 112,190 148,190 148,294" fill="#2a1e4d" />
+      <polygon points="148,190 164,198 164,294 148,294" fill="#191130" />
+      <rect x="122" y="206" width="5" height="5" fill="#94a3b8" opacity="0.6" />
+      <rect x="134" y="224" width="5" height="5" fill="#a78bfa" opacity="0.7" />
+
+      <polygon points="810,294 810,202 848,202 848,294" fill="#2a1e4d" />
+      <polygon points="848,202 864,210 864,294 848,294" fill="#191130" />
+      <rect x="822" y="218" width="5" height="5" fill="#a78bfa" opacity="0.7" />
+      <rect x="834" y="238" width="5" height="5" fill="#f472b6" opacity="0.6" />
+
+      <polygon points="895,294 895,222 932,222 932,294" fill="#231942" />
+      <polygon points="932,222 946,228 946,294 932,294" fill="#160f2b" />
+      <rect x="906" y="236" width="5" height="5" fill="#94a3b8" opacity="0.6" />
+    </g>
+
+    <rect x="0" y="210" width="1000" height="84" fill="url(#fog)" />
+
+    <rect x="0" y="294" width="1000" height="26" fill="#0b0914" />
+    <line x1="0" y1="294" x2="1000" y2="294" stroke="#6d28d9" stroke-width="1.2" opacity="0.8" />
+    <g stroke="#4c1d95" stroke-width="0.8" opacity="0.45">
+      <line x1="0" y1="305" x2="1000" y2="305" />
+      <line x1="120" y1="294" x2="60" y2="320" />
+      <line x1="260" y1="294" x2="220" y2="320" />
+      <line x1="400" y1="294" x2="380" y2="320" />
+      <line x1="500" y1="294" x2="500" y2="320" />
+      <line x1="600" y1="294" x2="620" y2="320" />
+      <line x1="740" y1="294" x2="780" y2="320" />
+      <line x1="880" y1="294" x2="940" y2="320" />
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-40 274" to="1040 274" dur="18s" repeatCount="indefinite" />
+
+      <ellipse cx="0" cy="21" rx="12" ry="2.5" fill="#000000" opacity="0.65" />
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0; 0,-2; 0,0" dur="0.85s" repeatCount="indefinite" />
+
+        <g transform="translate(0, -13)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="24; -24; 24" dur="0.85s" repeatCount="indefinite" />
+            <polygon points="-2,0 2,0 3,12 -1,13" fill="#475569" />
+          </g>
+        </g>
+
+        <g transform="translate(0, 0)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-24; 24; -24" dur="0.85s" repeatCount="indefinite" />
+            <polygon points="-3,0 3,0 3.5,19 -2,20" fill="#334155" />
+            <polygon points="-2,18 6,18 6,20 -2,20" fill="#475569" />
+          </g>
+        </g>
+
+        <polygon points="-5,-15 0,-16 0,1 -4,1" fill="#475569" />
+        <polygon points="0,-16 6,-15 4,1 0,1" fill="#94a3b8" />
+        <polygon points="0,-16 6,-15 5,-9 0,-10" fill="#cbd5e1" />
+
+        <polygon points="-4,-26 1,-27 1,-17 -4,-18 -5,-22" fill="#475569" />
+        <polygon points="1,-27 5,-25 6,-21 4,-17 1,-17" fill="#e2e8f0" />
+        <polygon points="2,-23 5.5,-23 5,-21.5 2,-21.5" fill="#c084fc" />
+
+        <g transform="translate(0, 0)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="24; -24; 24" dur="0.85s" repeatCount="indefinite" />
+            <polygon points="-3,0 3,0 3.5,19 -2,20" fill="#94a3b8" />
+            <polygon points="-2,18 6.5,18 6.5,20 -2,20" fill="#e2e8f0" />
+          </g>
+        </g>
+
+        <g transform="translate(0, -13)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-24; 24; -24" dur="0.85s" repeatCount="indefinite" />
+            <polygon points="-2,0 2.5,0 3,12 -1.5,13" fill="#cbd5e1" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <text x="500" y="54" text-anchor="middle" fill="#a78bfa" font-size="13" letter-spacing="3" class="mono">&lt; hello_world() &gt;</text>
+
+    <rect x="200" y="76" width="3" height="34" fill="#8b5cf6" />
+    <text x="500" y="105" text-anchor="middle" font-size="36" font-weight="800" letter-spacing="3" class="sans" xml:space="preserve"><tspan fill="#f8fafc">JOSÉ ANTÔNIO </tspan><tspan fill="#c084fc">GOMIDES</tspan></text>
+    <rect x="797" y="76" width="3" height="34" fill="#c084fc" />
+
+    <text x="500" y="134" text-anchor="middle" fill="#94a3b8" font-size="12" letter-spacing="2" class="mono">
+      BI &amp; ANÁLISE DE DADOS @ CRV INDUSTRIAL · SISTEMAS DE INFORMAÇÃO @ IF GOIANO
+    </text>
+
+    <g transform="translate(105, 160)">
+      <rect x="0" y="0" width="185" height="30" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#7c3aed" stroke-width="1" />
+      <text x="92.5" y="19" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="600" class="mono">[BI] Power BI &amp; DAX</text>
+
+      <rect x="200" y="0" width="185" height="30" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#c084fc" stroke-width="1" />
+      <text x="292.5" y="19" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="600" class="mono">[DATA] SQL &amp; Python</text>
+
+      <rect x="400" y="0" width="185" height="30" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#7c3aed" stroke-width="1" />
+      <text x="492.5" y="19" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="600" class="mono">&lt;/&gt; HTML, CSS &amp; JS</text>
+
+      <rect x="600" y="0" width="190" height="30" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#64748b" stroke-width="1" />
+      <text x="695" y="19" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="600" class="mono">[OPS] Docker &amp; Automação</text>
+    </g>
+
+    <g transform="translate(225, 202)">
+      <rect x="0" y="0" width="100" height="26" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1" />
+      <text x="50" y="17" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Power BI</text>
+
+      <rect x="112" y="0" width="100" height="26" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1" />
+      <text x="162" y="17" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Python</text>
+
+      <rect x="224" y="0" width="100" height="26" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1" />
+      <text x="274" y="17" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">SQL</text>
+
+      <rect x="336" y="0" width="100" height="26" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1" />
+      <text x="386" y="17" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">JavaScript</text>
+
+      <rect x="448" y="0" width="100" height="26" rx="2" fill="#0f0b1c" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1" />
+      <text x="498" y="17" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Excel</text>
+    </g>
+
+    <rect x="2" y="2" width="996" height="316" fill="url(#scanlines)" pointer-events="none" />
+  </g>
+
+  <rect x="2" y="2" width="996" height="316" rx="10" stroke="#5b21b6" stroke-width="1.5" fill="none" />
+</svg>

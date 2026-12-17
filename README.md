@@ -1,7 +1,5 @@
 <div align="center">
-  <a href="https://portfolio-jose-antonio-three.vercel.app" target="_blank" rel="noopener noreferrer">
-    <img src="./banner.svg" alt="Banner José Antônio Gomides — BI, Análise de Dados e Desenvolvimento Web" width="100%" />
-  </a>
+  <a href="https://portfolio-jose-antonio-three.vercel.app" target="_blank" rel="noopener noreferrer"><img src="./banner.svg" alt="Banner José Antônio Gomides — BI, Análise de Dados e Desenvolvimento Web" width="100%" /></a>
 
   <br /><br />
 
@@ -14,18 +12,10 @@
 
   <!-- Links Diretos -->
   <p>
-    <a href="https://portfolio-jose-antonio-three.vercel.app" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-7c3aed?style=flat-square&logo=googlechrome&logoColor=white&labelColor=120e21" alt="Portfólio — Visitar" />
-    </a>
-    <a href="https://www.linkedin.com/in/jose-antonio-812a66300" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/LinkedIn-Conectar-9333ea?style=flat-square&logo=linkedin&logoColor=white&labelColor=120e21" alt="LinkedIn — Conectar" />
-    </a>
-    <a href="https://github.com/josegomides?tab=repositories" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-a855f7?style=flat-square&logo=github&logoColor=white&labelColor=120e21" alt="GitHub — Repositórios" />
-    </a>
-    <a href="mailto:jose1987gomides@gmail.com">
-      <img src="https://img.shields.io/badge/E--mail-Contato-ec4899?style=flat-square&logo=gmail&logoColor=white&labelColor=120e21" alt="E-mail — Contato" />
-    </a>
+    <a href="https://portfolio-jose-antonio-three.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-7c3aed?style=flat-square&logo=googlechrome&logoColor=white&labelColor=120e21" alt="Portfólio — Visitar" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/jose-antonio-812a66300" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Conectar-9333ea?style=flat-square&logo=linkedin&logoColor=white&labelColor=120e21" alt="LinkedIn — Conectar" /></a>&nbsp;
+    <a href="https://github.com/josegomides?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-a855f7?style=flat-square&logo=github&logoColor=white&labelColor=120e21" alt="GitHub — Repositórios" /></a>&nbsp;
+    <a href="mailto:jose1987gomides@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-ec4899?style=flat-square&logo=gmail&logoColor=white&labelColor=120e21" alt="E-mail — Contato" /></a>
   </p>
 </div>
 
